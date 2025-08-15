@@ -1,0 +1,3 @@
+# Modern Data Warehouse Pipeline
+
+This project implements an end-to-end **data warehouse solution** using the Medallion architecture (Bronze, Silver, Gold layers) to enable structured analytics on large datasets. Data is extracted from multiple sources, transformed and cleaned using **Python and SQL**, and loaded into a **star schema** within PostgreSQL for optimized querying. Automated ETL pipelines ensure data consistency, while advanced SQL analytics deliver **business-ready datasets** to support decision-making and reporting.
